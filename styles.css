@@ -1,0 +1,213 @@
+:root {
+    --Dark-magenta: hsl(300, 43%, 22%);
+    --Soft-pink: hsl(333, 80%, 67%);
+    --Dark-grayish-magenta: hsl(303, 10%, 53%);
+    --light-grayish-magenta: hsl(300, 24%, 96%);
+    --white: hsl(0, 0%, 100%);
+}
+
+
+/* Reset + box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Document defaults */
+body {
+    font-family: "League Spartan", sans-serif;
+    font-size: 15px;
+    background-color: var(--white);
+    padding: 2rem 1.5rem;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+.left-sided {
+    width: 100%;
+    max-width: 400px;
+    margin: 0px auto;
+}
+
+.left-sided p {
+    text-align: center;
+    margin-top: 2em;
+    line-height: 1.4;
+    
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+    color: var(--Dark-magenta);
+}
+
+.right-sided {
+    margin: 2.5em 0;
+}
+
+.ratings {
+    background-color: var(--light-grayish-magenta);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5em 0;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.ratings p {
+    color: var(--Dark-magenta);
+    font-size: 15px;
+    line-height: 1.4;
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.card {
+    background-color: var(--Dark-magenta);
+    color: var(--white);
+    padding: 1.5em;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    margin: 1.5em auto;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin-bottom: 2em;
+}
+
+.profile p {
+    color: var(--Dark-grayish-magenta);
+}
+
+.profile-image{
+    border-radius: 50%;
+}
+
+blockquote {
+    line-height: 1.5;
+}
+
+/* Rating styles */
+.right-sided {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rating .star {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+.rating-text {
+    color: var(--Dark-grayish-magenta);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+@media screen and (min-width: 768px) {
+    body {
+        font-family: "League Spartan", sans-serif;
+        font-size: 15px;
+        background-color: var(--light-grayish-magenta);
+    }
+
+    main {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        background-color: var(--white);
+        max-width: 1024px;
+        margin: 0 auto;
+        border-radius: 10px;
+    }
+
+    section {
+        flex-direction: row;
+        padding-bottom: 2rem;
+    }
+
+    .container {
+        display: flex;
+        max-width: 900px;
+        justify-content: space-between;
+        padding: 0;
+    }
+
+    .left-sided {
+        margin: 0;
+        padding: 1.5em 0;
+    }
+
+
+    .ratings {
+        flex-direction: row;
+        padding: 1px;
+        gap: 21px;
+    }
+
+    .ratings.first{
+        position: relative;
+        left: -60px;
+    }
+
+    .ratings.second {
+        position: relative;
+        left: -30px;
+    }
+
+    
+
+    .cards-container {
+        display: flex;
+        gap: 1.5em;
+        margin-top: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .card.two {
+        position: relative;
+        top: 15px;
+    }
+    .card.three {
+        position: relative;
+        top: 30px;
+    }
+
+    h1 {
+    font-weight: 700;
+    font-size: 40px;
+    text-align: start;
+    color: var(--Dark-magenta);
+}
+
+    .left-sided p {
+    text-align: start;
+    margin-top: 2em;
+    line-height: 1.4;
+    
+}
+}
+
